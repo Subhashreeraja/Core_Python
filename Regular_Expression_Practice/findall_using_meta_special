@@ -1,0 +1,8 @@
+import re
+text="Alan Turing was a pioneer of theoretical computer science and artificial intelligence.He was born on 23 June 1912 in Maida Vale,London super"
+res=re.findall('\AA',text)
+res2=re.findall('\ATuring',text)
+print("Result={}".format(res))
+print("Result={}".format(res2))
+res3=re.findall(r'\ble',text)
+print("Result={}".format(res3))
